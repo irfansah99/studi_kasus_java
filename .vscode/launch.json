@@ -8,6 +8,20 @@
       "type": "java",
       "name": "Main",
       "request": "launch",
+      "mainClass": "sistem_inventaris_barang.Main",
+      "projectName": "Dasar_Java_156b2aff"
+    },
+    {
+      "type": "java",
+      "name": "Main",
+      "request": "launch",
+      "mainClass": "Sistem_Inventaris_Barang.Main",
+      "projectName": "Dasar_Java_156b2aff"
+    },
+    {
+      "type": "java",
+      "name": "Main",
+      "request": "launch",
       "mainClass": "pengelolaan_nilai_mahasiswa.Main",
       "projectName": "Dasar_Java_156b2aff"
     },
